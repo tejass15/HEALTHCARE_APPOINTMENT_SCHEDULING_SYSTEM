@@ -1,0 +1,75 @@
+/* Ensure html and body take up full height */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* Ensure the React root div expands */
+#root {
+  height: 100%;
+  min-height: 100vh;
+}
+
+/* Optional: Make your main app component fill the space */
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+/* src/App.css */
+.hover-card {
+  transition: all 0.3s ease-in-out;
+}
+
+.hover-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 1rem 3rem rgba(0,0,0,.175) !important;
+}
+
+.hover-up:hover {
+  transform: scale(1.05);
+  transition: 0.2s ease;
+}
+
+/* Background Gradients */
+.bg-primary-subtle {
+  background-color: #e7f1ff;
+}
+
+.shadow-2xl {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* App.css */
+body {
+    background-color: #f8f9fa; /* Light grey background for the whole app */
+    font-family: 'Poppins', sans-serif;
+}
+
+.input-group-text {
+    color: #0d6efd; /* Primary color for icons */
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #0d6efd, #004dc2);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, #004dc2, #0d6efd);
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+.bg-primary-subtle {
+    background-color: #e7f1ff !important;
+}
+
+/* Custom rounded corners for the register card image side */
+.rounded-4 {
+    border-radius: 1.5rem !important;
+}

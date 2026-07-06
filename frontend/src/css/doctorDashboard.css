@@ -1,0 +1,48 @@
+.doctor-dashboard {
+
+    background: #f4f7fc;
+
+    min-height: 100vh;
+}
+
+.dashboard-content {
+
+    margin-left: 260px;
+
+    padding: 30px;
+}
+
+.welcome-section {
+
+    background: white;
+}
+
+.dashboard-cards .card {
+
+    transition: 0.3s;
+}
+
+.dashboard-cards .card:hover {
+
+    transform: translateY(-5px);
+}
+
+.appointment-section table th {
+
+    font-weight: 700;
+}
+
+.appointment-section table td {
+
+    vertical-align: middle;
+}
+
+@media(max-width:768px){
+
+    .dashboard-content{
+
+        margin-left: 0;
+
+        padding: 15px;
+    }
+}

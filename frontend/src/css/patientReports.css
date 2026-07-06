@@ -1,0 +1,149 @@
+/* src/css/patientReports.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.patient-portal-container {
+  display: flex !important;
+  width: 100vw;
+  height: 90px;
+  overflow: hidden;
+  background-color: #f8fafc;
+  font-family: 'Poppins', sans-serif;
+
+}
+
+.records-workspace {
+  flex: 1;
+  padding: 35px;
+  overflow-y: auto;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.records-inner {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+}
+
+.records-counter-badge {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  color: #334155;
+}
+
+/* ==========================================================================
+   REPORT CARD STACKS
+   ========================================================================== */
+.report-history-item {
+  border: 1px solid #e2e8f0;
+}
+
+.medical-icon-box {
+  width: 48px;
+  height: 48px;
+  background-color: #eff6ff;
+  color: #2563eb;
+  font-size: 22px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.condition-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.inner-divider {
+  border: 0;
+  height: 1px;
+  background-color: #f1f5f9;
+}
+
+/* CARDS DATA NODES */
+.report-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 24px;
+}
+
+.detail-data-node strong {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #64748b;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.detail-data-node p {
+  font-size: 14px;
+  color: #1e293b;
+  margin: 0;
+  font-weight: 500;
+}
+
+.highlight-box {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 12px;
+  border-radius: 8px;
+  grid-row: span 2;
+}
+
+.follow-up-banner {
+  background-color: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #b45309;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  display: inline-block;
+}
+
+/* PRINT ACTION TRIGGER TRIGGER UTILITY BUTTON */
+.print-report-btn {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #475569;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.print-report-btn:hover {
+  background-color: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+/* ==========================================================================
+   PRINTER CLEAN OVERRIDES FILTER
+   ========================================================================== */
+@media print {
+  .patient-portal-container { display: block !important; background: #fff; }
+  .admin-sidebar, .patient-sidebar, .print-report-btn, .records-header { display: none !important; }
+  .records-workspace { padding: 0; overflow: visible; }
+  .report-history-item { page-break-inside: avoid; border: 2px solid #000 !important; box-shadow: none !important; margin-bottom: 30px; }
+}
+
+@media (max-width: 768px) {
+  .report-details-grid { grid-template-columns: 1fr; }
+  .report-item-top { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .print-report-btn { width: 100%; text-align: center; }
+}

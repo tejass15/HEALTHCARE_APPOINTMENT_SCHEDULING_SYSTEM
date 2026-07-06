@@ -1,0 +1,174 @@
+/* src/css/patientDashboard.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* CORE CONTENT PAGE CONTAINER MAPPING */
+.patient-dashboard {
+  display: flex;
+  min-height: calc(100vh - 20px);
+  background-color: #f8fafc;
+  font-family: 'Poppins', sans-serif;
+}
+
+.dashboard-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   WELCOME BANNER SECTION
+   ========================================================================== */
+.welcome-section {
+  background: linear-gradient(135deg, #ffffff 0%, #e0f2fe 100%) !important;
+  border: 1px solid #bae6fd;
+  transition: transform 0.3s ease;
+}
+
+.welcome-section:hover {
+  transform: translateY(-2px);
+}
+
+.welcome-section h1 {
+  font-size: 28px;
+  letter-spacing: -0.5px;
+}
+
+/* ==========================================================================
+   METRIC COUNTER CARDS
+   ========================================================================== */
+.dashboard-cards .card {
+  border: 1px solid #e2e8f0 !important;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dashboard-cards .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05) !important;
+}
+
+.dashboard-cards h2 {
+  font-size: 42px;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+/* ==========================================================================
+   QUICK ACTION INTERACTIVE BUTTONS
+   ========================================================================== */
+.quick-actions .btn-primary {
+  background-color: #2563eb;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.quick-actions .btn-primary:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.quick-actions .btn-outline-secondary {
+  border-color: #cbd5e1;
+  color: #475569;
+  transition: all 0.2s ease;
+}
+
+.quick-actions .btn-outline-secondary:hover {
+  background-color: #f1f5f9;
+  color: #1e293b;
+  border-color: #94a3b8;
+}
+
+/* ==========================================================================
+   RECENT APPOINTMENTS RECORD DATA TABLE
+   ========================================================================== */
+.appointment-section {
+  border: 1px solid #e2e8f0;
+}
+
+.appointment-section h3 {
+  font-size: 20px;
+  letter-spacing: -0.3px;
+}
+
+.table th {
+  background-color: #f8fafc !important;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+.table td {
+  padding: 16px;
+  font-size: 14.5px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f8fafc !important;
+}
+
+/* STATUS CHIPS STYLING BADGES */
+.badge {
+  font-size: 12px !important;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.bg-warning {
+  background-color: #fef3c7 !important;
+  color: #d97706 !important;
+  border: 1px solid #fde68a;
+}
+
+.bg-success {
+  background-color: #dcfce7 !important;
+  color: #15803d !important;
+  border: 1px solid #bbf7d0;
+}
+
+.bg-info {
+  background-color: #e0f2fe !important;
+  color: #0369a1 !important;
+  border: 1px solid #bae6fd;
+}
+
+.bg-secondary {
+  background-color: #f1f5f9 !important;
+  color: #475569 !important;
+  border: 1px solid #e2e8f0;
+}
+
+/* ==========================================================================
+   RESPONSIVE MEDIA BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 768px) {
+  .welcome-section img {
+    display: none; /* Drop image illustration context on small mobile screen boundaries */
+  }
+  
+  .welcome-section {
+    text-align: center;
+    padding: 24px !important;
+  }
+  
+  .quick-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .quick-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+}

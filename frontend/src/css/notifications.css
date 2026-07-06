@@ -1,0 +1,123 @@
+/* src/css/notifications.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ==========================================================================
+   1. HORIZONTAL SPLIT CONTAINER STRUCTURAL ALIGNMENT
+   ========================================================================== */
+.patient-portal-container {
+  display: flex !important;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #f8fafc;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* RIGHT HAND SCROLLABLE INNER SECTION */
+.notifications-workspace {
+  flex: 1;
+  padding: 35px;
+  overflow-y: auto;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.notifications-inner {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* HEADER BLUE BANNER MODULE */
+.notifications-header-banner {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  border-radius: 16px;
+}
+
+.notifications-header-banner h1 {
+  font-size: 26px;
+  letter-spacing: -0.5px;
+}
+
+/* ==========================================================================
+   2. INTERACTIVE ALERT DISPLAY CARDS
+   ========================================================================== */
+.notification-interactive-card {
+  border: 1px solid #e2e8f0;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.notification-interactive-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05) !important;
+  border-color: #cbd5e1;
+}
+
+/* Distinct visual treatment styling for incoming diagnostic files */
+.report-alert-type {
+  border-left: 5px solid #10b981 !important; /* Premium Emerald Accent indicator strip */
+  background: linear-gradient(90deg, #f0fdf4 0%, #ffffff 150px) !important;
+}
+
+/* Read/Unread internal context status styling */
+.alert-unread {
+  background-color: #ffffff;
+}
+.alert-read {
+  opacity: 0.8;
+  background-color: #f8fafc;
+}
+
+/* BADGE ICON STRUCTURAL BOX */
+.alert-badge-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+.icon-status { background-color: #eff6ff; color: #2563eb; }
+.icon-report { background-color: #dcfce7; color: #16a34a; }
+
+.alert-title {
+  font-size: 16px;
+  letter-spacing: -0.3px;
+}
+
+.alert-body-text {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ACTION CHIP OVERLAY LAYER */
+.action-required-badge {
+  background-color: #10b981;
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.alert-time {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.empty-notification-card {
+  border: 1px solid #e2e8f0;
+}
+
+@media (max-width: 600px) {
+  .notification-interactive-card .d-flex { flex-direction: column; align-items: flex-start !important; gap: 10px; }
+  .alert-time { align-self: flex-end; }
+  .alert-body-text { ps-padding: 0; padding-left: 0; }
+}

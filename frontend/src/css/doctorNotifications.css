@@ -1,0 +1,150 @@
+/* src/css/doctorNotifications.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ==========================================================================
+   1. MASTER SIDEBAR HORIZONTAL FLEX ROW SYNC
+   ========================================================================== */
+.doctor-portal-container {
+  display: flex !important;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #f8fafc;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* RIGHT HAND SIDE SCROLLABLE VIEWPORT COMPONENT STAGE */
+.notifications-workspace {
+  flex: 1;
+  padding: 35px;
+  overflow-y: auto;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.notifications-inner {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* TOP GRADIENT HEADER MODULE */
+.notifications-header-banner {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.08);
+}
+
+.notifications-header-banner h1 {
+  font-size: 26px;
+  letter-spacing: -0.5px;
+}
+
+/* ==========================================================================
+   2. DOCTOR NOTIFICATION CARD MATRIX ELEMENTS
+   ========================================================================== */
+.doctor-notification-card {
+  border: 1px solid #e2e8f0;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.doctor-notification-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.04) !important;
+  border-color: #cbd5e1;
+}
+
+/* Operational Conditional Card Layout states */
+.alert-unread {
+  border-left: 4px solid #2563eb !important; /* Royal Blue highlight badge line for fresh items */
+  background-color: #ffffff;
+}
+
+.alert-read {
+  background-color: #f8fafc;
+  opacity: 0.75;
+}
+
+/* AVATAR BOX BADGES */
+.alert-badge-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.icon-standard { background-color: #f1f5f9; color: #64748b; }
+.icon-action-needed { background-color: #fef3c7; color: #d97706; } /* Action Required Alert styling */
+
+.alert-title {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.alert-body-text {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.alert-time {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   3. PREMIUM ACTION CONTROL ACTION BUTTON CONFIGURATIONS
+   ========================================================================== */
+.card-action-footer-bar {
+  border-color: #f1f5f9 !important;
+}
+
+/* Royal Green Approval Button */
+.btn-approve-action {
+  background-color: #10b981 !important;
+  border: 1px solid #10b981 !important;
+  color: #ffffff !important;
+  font-size: 12.5px;
+  padding: 6px 18px !important;
+  transition: all 0.2s ease;
+}
+
+.btn-approve-action:hover:not(:disabled) {
+  background-color: #059669 !important;
+  box-shadow: 0 4px 10px rgba(16, 185, 129, 0.2);
+}
+
+/* Red Outlined Rejection Action */
+.btn-reject-action {
+  background-color: #ffffff !important;
+  border: 1px solid #f87171 !important;
+  color: #ef4444 !important;
+  font-size: 12.5px;
+  padding: 6px 18px !important;
+  transition: all 0.2s ease;
+}
+
+.btn-reject-action:hover:not(:disabled) {
+  background-color: #fee2e2 !important;
+}
+
+.btn-link:hover {
+  color: #1e40af !important;
+}
+
+.empty-notification-card {
+  border: 1px solid #e2e8f0;
+}
+
+@media (max-width: 600px) {
+  .doctor-notification-card .d-flex { flex-direction: column; align-items: flex-start !important; gap: 12px; }
+  .alert-time { align-self: flex-end; }
+  .card-action-footer-bar { flex-direction: column; align-items: flex-start; gap: 15px; }
+  .card-action-footer-bar .d-flex { width: 100%; }
+  .btn-approve-action, .btn-reject-action { flex: 1; text-align: center; }
+}

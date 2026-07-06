@@ -1,0 +1,194 @@
+/* src/css/doctorReports.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.report-container {
+  font-family: 'Poppins', sans-serif;
+}
+
+.reports-header {
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 16px;
+  margin-top: 20px;
+  margin-left: 20px;
+
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+}
+
+/* ==========================================================================
+   🚀 THE CORE GRID MATRIX INFRASTRUCTURE
+   ========================================================================== */
+.reports-grid-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Generates 2 uniform columns side-by-side */
+  gap: 20px; /* Space between rows and columns */
+  width: 80%;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+/* INDIVIDUAL GRID ITEM BOX */
+.report-card-item {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+  overflow: hidden;
+  transition: all 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+}
+
+.report-card-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  border-color: #cbd5e1;
+}
+
+/* Highlights the active editing card */
+.card-on-edit {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* CARD INNER WRAPPER VIEW */
+.report-view-wrapper {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* METADATA ACCENT TOP BAR */
+.card-top-accent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge-id {
+  background-color: #f1f5f9;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.badge-patient-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+/* HEALTH LABELS CONFIGURATIONS */
+.disease-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.report-details-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1; /* Pushes button-footer perfectly flat along margins */
+}
+
+.detail-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail-row strong {
+  font-size: 12.5px;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-row p {
+  font-size: 14px;
+  color: #334155;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* PILL TIMESTAMPS */
+.follow-up-pill {
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1e40af;
+  padding: 8px 14px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+}
+
+/* TRIGGER CONTROLS BUTTONS */
+.btn-edit-trigger {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #2563eb;
+  padding: 6px 16px;
+  font-size: 13.5px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-edit-trigger:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+}
+
+/* ==========================================================================
+   EDIT CARD LAYER STYLES
+   ========================================================================== */
+.extra-small-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+  display: block;
+}
+
+.report-edit-wrapper input,
+.report-edit-wrapper textarea {
+  font-size: 14px !important;
+  color: #0f172a !important;
+  border-radius: 8px !important;
+  border: 1px solid #cbd5e1 !important;
+  padding: 8px 12px !important;
+}
+
+.report-edit-wrapper input:focus,
+.report-edit-wrapper textarea:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15) !important;
+  outline: none;
+}
+
+/* ==========================================================================
+   DYNAMIC RESPONSIVE ADJUSTMENTS
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .reports-grid-matrix {
+    grid-template-columns: 1fr; /* Stacks cards vertically into a single column on tablets/phones */
+    gap: 16px;
+  }
+}

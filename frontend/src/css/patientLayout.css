@@ -1,0 +1,144 @@
+/* src/css/sidebar.css */
+
+.sidebar-container {
+  width: 260px;
+  min-width: 260px;
+  height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  font-family: 'Poppins', sans-serif;
+  z-index: 100;
+}
+
+/* BRAND LOGO HEADER */
+.sidebar-brand {
+  padding: 24px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+/* USER DETAILS BRIEF PANEL */
+.sidebar-user-box {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #f8fafc;
+  margin: 15px;
+  border-radius: 12px;
+  border: 1px solid #f1f5f9;
+}
+
+.avatar-circle {
+  width: 40px;
+  height: 40px;
+  background-color: #e2e8f0;
+  color: #475569;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.user-info {
+  flex: 1;
+  overflow: hidden;
+}
+
+.user-info h6 {
+  font-size: 13.5px;
+  color: #1e293b;
+  margin: 0;
+}
+
+.user-info .badge {
+  font-size: 10px;
+  padding: 3px 8px;
+  margin-top: 4px;
+}
+
+/* NAVIGATION NAVIGATION ACTIONS LINK LIST */
+.sidebar-links {
+  flex: 1;
+  padding: 10px 15px;
+  overflow-y: auto;
+}
+
+.section-title {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #94a3b8;
+  font-weight: 600;
+  padding: 12px 12px 6px;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  color: #475569;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px;
+  margin-bottom: 4px;
+  transition: all 0.2s ease-in-out;
+}
+
+.sidebar-item i {
+  font-size: 16px;
+}
+
+.sidebar-item:hover {
+  background-color: #f1f5f9;
+  color: #2563eb;
+}
+
+/* ACTIVE HIGHLIGHT STATE FOR ROUTER MATCHES */
+.active-link {
+  background-color: #e0f2fe !important;
+  color: #2563eb !important;
+  font-weight: 600;
+}
+
+/* SIDEBAR FOOTER DECK PANEL */
+.sidebar-footer {
+  padding: 15px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.btn-logout {
+  width: 100%;
+  padding: 11px;
+  background: transparent;
+  border: none;
+  color: #ef4444;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-logout:hover {
+  background-color: #fef2f2;
+}
+
+.bg-primary-subtle {
+  background-color: #e7f1ff !important;
+}

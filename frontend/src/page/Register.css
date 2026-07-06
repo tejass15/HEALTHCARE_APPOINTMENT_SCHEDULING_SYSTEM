@@ -1,0 +1,208 @@
+/* ==========================================
+   1. GLOBAL RESET & WRAPPER FIX
+   ========================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body, html {
+  height: 100%;
+  background-color: #f4f7f6;
+  color: #333;
+  overflow: hidden; /* Prevents the entire page from double-scrolling */
+}
+
+/* The main container holds the left illustration and right form workspace.
+   We use top padding to push everything safely below your fixed navbar.
+   Adjust '80px' if your navbar happens to be even thicker.
+*/
+.auth-container {
+  display: flex;
+  height: 100vh; 
+  padding-top: 80px; /* Safe-zone padding to stop Navbar overlap */
+  background-color: #ffffff;
+  width: 100%;
+}
+
+/* ==========================================
+   2. SPLIT SCREEN WORKSPACE
+   ========================================== */
+
+/* Left Side Vector Graphic */
+.auth-left {
+  flex: 12; /* Balances widescreen space */
+  max-width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #eef2f7;
+  padding: 2rem;
+}
+
+.auth-left img {
+  max-width: 80%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Right Side Form Workspace - THE FIX FOR HIDDEN INPUTS */
+.auth-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* Aligns to top so scrolling starts properly */
+  padding: 2.5rem 2rem;
+  background-color: #ffffff;
+  
+  /* These properties make sure long forms scroll and don't hide fields */
+  overflow-y: auto; 
+  height: 100%; 
+}
+
+/* ==========================================
+   3. THE AUTH CARD & FORM ELEMENTS
+   ========================================== */
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+  margin: auto 0; /* Centers card vertically within the scrollable zone */
+  padding: 1rem 0; /* Extra breathing room at top and bottom */
+}
+
+.auth-card h1 {
+  font-size: 2rem;
+  color: #1a202c;
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+}
+
+.text-muted {
+  color: #718096;
+}
+
+.small {
+  font-size: 0.85rem;
+}
+
+.text-uppercase {
+  text-transform: uppercase;
+}
+
+.tracking-1 {
+  letter-spacing: 1px;
+  margin-bottom: 1.75rem;
+}
+
+/* Input Fields wrappers */
+.input-field-wrapper {
+  margin-bottom: 1.1rem;
+  position: relative;
+  width: 100%;
+}
+
+.input-field-wrapper input,
+.input-field-wrapper select,
+.input-field-wrapper textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #f8fafc;
+  color: #334155;
+  transition: all 0.2s ease-in-out;
+}
+
+.input-field-wrapper input:focus,
+.input-field-wrapper select:focus,
+.input-field-wrapper textarea:focus {
+  outline: none;
+  border-color: #4f46e5;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.input-field-wrapper textarea {
+  resize: none; /* Prevents manual resizing from breaking the container layout */
+}
+
+/* Validation Danger Text */
+.text-danger {
+  color: #dc3545;
+}
+
+.mt-1 {
+  margin-top: 0.25rem;
+}
+
+.d-block {
+  display: block;
+}
+
+.me-1 {
+  margin-right: 0.25rem;
+}
+
+/* ==========================================
+   4. BUTTONS & LINK REDIRECTS
+   ========================================== */
+.auth-submit-btn {
+  width: 100%;
+  padding: 0.85rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #4f46e5;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 0.5rem;
+}
+
+.auth-submit-btn:hover {
+  background-color: #4338ca;
+}
+
+.auth-link {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #64748b;
+  margin-top: 1.5rem;
+  padding-bottom: 2rem; /* Guarantees space below the final links when scrolling */
+}
+
+.auth-link a {
+  color: #4f46e5;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}
+
+.ms-1 {
+  margin-left: 0.25rem;
+}
+
+/* ==========================================
+   5. RESPONSIVE RESPONSIVENESS
+   ========================================== */
+@media (max-width: 992px) {
+  .auth-left {
+    display: none; /* Hides image column on smaller laptop screens/tablets */
+  }
+  
+  .auth-container {
+    padding-top: 70px; /* Adjusts top spacing for mobile sizes */
+  }
+  
+  .auth-right {
+    padding: 1.5rem;
+  }
+}

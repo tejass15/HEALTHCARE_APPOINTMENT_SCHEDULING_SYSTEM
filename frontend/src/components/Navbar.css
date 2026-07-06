@@ -1,0 +1,75 @@
+.custom-navbar {
+    background: linear-gradient(90deg, #99baea, #0d5bd0);
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1050;
+}
+.body {
+  padding-top: 75px; /* Adjust this number to match your exact navbar height */
+}
+.brand-logo {
+    color: white !important;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-custom-link {
+    color: white !important;
+    font-size: 17px;
+    margin-left: 15px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.nav-custom-link:hover {
+    color: #ffd166 !important;
+    transform: translateY(-2px);
+}
+
+.login-btn {
+    background-color: white;
+    color: #0d6efd;
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 8px 22px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #e9ecef;
+    transform: scale(1.05);
+}
+
+.register-btn {
+    background-color: #ffd166;
+    color: rgb(228, 218, 218);
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 8px 22px;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background-color: #ffca3a;
+    transform: scale(1.05);
+}
+
+@media screen and (max-width: 1200px) {
+
+    .nav-custom-link {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .login-btn,
+    .register-btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+}

@@ -1,0 +1,124 @@
+/* src/css/profile.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ==========================================================================
+   1. LAYOUT CONSTRAINTS SIDE-BY-SIDE FRAME
+   ========================================================================== */
+.profile-page-container {
+  display: flex !important;          /* Forces Sidebar and Profile details to align horizontally */
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #f8fafc;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* MAIN PANEL LAYOUT CONTAINER COMPONENT WORKING AREA */
+.profile-workspace {
+  flex: 1;                          /* Pulls space accurately past layout margins */
+  padding: 35px;
+  overflow-y: auto;                 /* Handles scroll heights cleanly */
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+/* MASTER CARD BOX SHELL */
+.profile-card {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+}
+
+/* ==========================================================================
+   2. TOP HERO GRADIENT BANNER
+   ========================================================================== */
+.profile-header {
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.profile-avatar-wrapper i {
+  color: #ffffff;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.profile-header h2 {
+  font-size: 24px;
+  letter-spacing: -0.5px;
+}
+
+.profile-header .badge {
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   3. INTERNAL INTERACTIVE INPUT FORMS
+   ========================================================================== */
+.form-label-custom {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+.form-input-custom {
+  border: 1px solid #cbd5e1 !important;
+  background-color: #ffffff !important;
+  font-size: 14px !important;
+  color: #0f172a !important;
+  padding: 10px 14px !important;
+  border-radius: 8px !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+.form-input-custom:focus:not(:disabled) {
+  border-color: #2563eb !important;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12) !important;
+}
+
+/* Explicit treatment for non-editable security states */
+.form-input-custom:disabled {
+  background-color: #f1f5f9 !important;
+  color: #64748b !important;
+  cursor: not-allowed;
+  border-color: #e2e8f0 !important;
+}
+
+/* ==========================================================================
+   4. PRIMARY ACTIONS BUTTONS CONTROLS
+   ========================================================================== */
+.profile-actions .btn-primary {
+  background-color: #2563eb;
+  border: none;
+}
+.profile-actions .btn-primary:hover {
+  background-color: #1d4ed8;
+}
+
+.profile-actions .btn-success {
+  background-color: #16a34a;
+  border: none;
+}
+.profile-actions .btn-success:hover {
+  background-color: #15803d;
+}
+
+.profile-actions .btn-outline-secondary {
+  border-color: #cbd5e1;
+  color: #475569;
+}
+.profile-actions .btn-outline-secondary:hover {
+  background-color: #f1f5f9;
+  color: #1e293b;
+}

@@ -1,0 +1,152 @@
+/* src/css/adminSidebar.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.admin-sidebar {
+  width: 260px;
+  min-width: 260px;
+  height: 100vh;
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%); /* Deep Professional Slate Theme */
+  display: flex;
+  flex-direction: column;
+  color: #f8fafc;
+  font-family: 'Poppins', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ==========================================================================
+   BRAND LOGO ZONE
+   ========================================================================== */
+.sidebar-logo {
+  padding: 30px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.sidebar-logo h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #38bdf8; /* Luminous Cyan Medical Identity Tint */
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.sidebar-logo p {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #94a3b8;
+  margin: 5px 0 0 0;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+/* ==========================================================================
+   NAVIGATION LIST & BOOTSTRAP ICON ALIGNMENTS
+   ========================================================================== */
+.sidebar-menu {
+  list-style: none;
+  padding: 25px 16px;
+  margin: 0;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.sidebar-menu li {
+  margin-bottom: 8px;
+}
+
+.sidebar-menu a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  color: #94a3b8; /* Muted slate for rest states */
+  text-decoration: none;
+  font-size: 14.5px;
+  font-weight: 500;
+  border-radius: 10px;
+  transition: all 0.25s ease-in-out;
+}
+
+/* Base Style for all Bootstrap Icons */
+.sidebar-menu a i {
+  font-size: 20px;
+  color: #64748b; /* Gives icons a distinct secondary shade */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  transition: all 0.25s ease;
+}
+
+/* ==========================================================================
+   INTERACTIVE HOVER & ACTIVE ROUTER STATES
+   ========================================================================== */
+.sidebar-menu a:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+}
+
+.sidebar-menu a:hover i {
+  color: #38bdf8; /* Icons light up with cyan on hover */
+  transform: scale(1.1) translateX(2px);
+}
+
+/* Active class applied automatically when current route matches path */
+.sidebar-menu a.active,
+.sidebar-menu a:focus {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8); /* Vibrant Royal Blue Selection */
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* Active override to ensure icon switches color along with parent card text */
+.sidebar-menu a.active i,
+.sidebar-menu a:focus i {
+  color: #ffffff !important;
+  transform: none !important;
+}
+
+/* ==========================================================================
+   DESTRUCTIVE ACTION LOGOUT FOOTER
+   ========================================================================== */
+.sidebar-bottom {
+  padding: 20px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.logout-btn {
+  width: 100%;
+  background-color: rgba(239, 68, 68, 0.08); /* Soft velvet red tint background */
+  border: 1px solid rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14.5px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.logout-btn i {
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.logout-btn:hover {
+  background-color: #ef4444; /* Solid defensive red fill on deliberate click intent */
+  color: #ffffff;
+  border-color: #ef4444;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.25);
+}
+
+.logout-btn:hover i {
+  transform: translateX(-2px); /* Subtle shift backward to visually hint action exit direction */
+}

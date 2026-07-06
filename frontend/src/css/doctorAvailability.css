@@ -1,0 +1,83 @@
+/* src/css/doctorAvailability.css */
+.page-title {
+
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.availability-page-container {
+  min-height: calc(100vh - 80px);
+  background-color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 35px 15px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.max-width-layout {
+  max-width: 1000px;
+}
+
+.availability-card {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #b7b8b9;
+}
+
+.availability-header {
+  background: linear-gradient(135deg, #0f172a, #1e293b); /* Deep dark dashboard brand standard layout coloring */
+}
+
+.form-control {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.form-control:focus {
+  border-color: #2563eb !important;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15) !important;
+}
+
+/* QUICK CHIP CONTROLS PRESETS BUTTONS */
+.chip-btn {
+  background-color: #f1f5f9;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+  border-radius: 50px;
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.chip-btn:hover {
+  background-color: #e0f2fe;
+  color: #2563eb;
+  border-color: #bae6fd;
+}
+
+/* REGISTRY MONITOR TABLE ELEMENTS */
+.table th {
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px 10px;
+}
+
+.table td {
+  padding: 14px 10px;
+  font-size: 14px;
+}
+
+.btn-outline-danger:hover {
+  background-color: #fef2f2 !important;
+  color: #dc2626 !important;
+}

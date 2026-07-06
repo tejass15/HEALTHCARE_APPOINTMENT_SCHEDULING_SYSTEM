@@ -1,0 +1,197 @@
+/* src/css/adminPatients.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ==========================================================================
+   1. LAYOUT RESET & SIDE-BY-SIDE SIDEBAR ALIGNMENT
+   ========================================================================== */
+.admin-layout-container {
+  display: flex !important;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #f8fafc;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.admin-main-workspace {
+  flex: 1;
+  padding: 35px;
+  overflow-y: auto;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+/* HEADER MODULE */
+.admin-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 20px;
+}
+
+.page-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+}
+
+.system-counter-badge {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 8px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #334155;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+/* ==========================================================================
+   2. DATA TABLE STRUCTURE CARD
+   ========================================================================== */
+.admin-table-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-table th {
+  background-color: #f8fafc;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.admin-table td {
+  padding: 18px 24px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14.5px;
+  color: #334155;
+}
+
+/* Deactivated row styling treatment */
+.row-deactivated td {
+  background-color: #fafafa;
+  opacity: 0.7;
+}
+
+/* AVATAR IDENTITY SCHEMES */
+.patient-name {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.patient-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  font-weight: 600;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.03);
+}
+
+.avatar-disabled {
+  background-color: #f1f5f9;
+  color: #94a3b8;
+}
+
+.extra-small-id {
+  font-size: 11.5px;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+/* ==========================================================================
+   3. STATUS PILLS & INTERACTIVE SWITCH CONTROLS
+   ========================================================================== */
+.status-indicator-pill {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 50px;
+  display: inline-block;
+  min-width: 80px;
+  text-align: center;
+}
+
+.pill-active {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.pill-inactive {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Custom Bootstrap switch toggle tweaks */
+.custom-switch-toggle .form-check-input {
+  cursor: pointer;
+  width: 2.2em;
+  height: 1.2em;
+}
+
+.custom-switch-toggle .form-check-input:checked {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+/* ==========================================================================
+   4. DESTRUCTIVE ACTIONS PURGE TRIGGER BUTTONS
+   ========================================================================== */
+.btn-delete-action {
+  background-color: #ffffff;
+  border: 1px solid #f87171;
+  color: #ef4444;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-delete-action:hover {
+  background-color: #ef4444;
+  color: #ffffff;
+  border-color: #ef4444;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.15);
+}
+
+.btn-delete-action i {
+  font-size: 14px;
+}
+
+/* ==========================================================================
+   5. RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 900px) {
+  .admin-page-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .system-counter-badge { align-self: flex-end; }
+  .admin-main-workspace { padding: 20px; }
+}

@@ -1,0 +1,20 @@
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Spring Boot
+backend/target/
+
+# IDE Files
+.vscode/
+.idea/
+
+# Environment Files
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,209 @@
+/* ==========================================================================
+   AUTHENTICATION STYLESHEET (Login & Register Split-Screen Layout)
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Master Container: Sits perfectly below your Navbar */
+.auth-container {
+  display: flex;
+  width: 100vw;
+  height: calc(100vh - 70px); /* Adjusts dynamically to leave space for your top Navbar */
+  background-color: #f8fafc;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* ==========================================================================
+   LEFT SIDE SIDEBAR GRAPHIC (Hidden cleanly on smaller mobile viewports)
+   ========================================================================== */
+.auth-left {
+  flex: 1.1;
+  background-color: #eff6ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.auth-left img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply; /* Removes white backgrounds from vectors gracefully */
+  animation: floatAnimation 4s ease-in-out infinite;
+}
+
+/* ==========================================================================
+   RIGHT SIDE USER FORM INPUT PANEL
+   ========================================================================== */
+.auth-right {
+  flex: 0.9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  padding: 40px;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.02);
+}
+
+/* Handles scrolling wrapper constraints safely for the longer Register Form */
+.register-scroll {
+  overflow-y: auto;
+}
+
+/* ==========================================================================
+   CORE INTERACTIVE CARD & ELEMENT GROUPS
+   ========================================================================== */
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+.auth-card h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.5px;
+}
+
+.auth-card p {
+  font-size: 15px;
+  color: #64748b;
+  margin: 0 0 32px 0;
+}
+
+/* Form Layout Stack Rules */
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.input-field-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Uniform Form Inputs, Dropdown Selectors, and Textareas */
+.auth-card input, 
+.auth-card select, 
+.auth-card textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14.5px;
+  color: #0f172a;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Focus Highlights */
+.auth-card input:focus, 
+.auth-card select:focus, 
+.auth-card textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+  background-color: #ffffff;
+}
+
+/* Textarea specific row configuration spacing overrides */
+.auth-card textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* ==========================================================================
+   PRIMARY SUBMIT BUTTON
+   ========================================================================== */
+.auth-card button[type="submit"], 
+.auth-submit-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #2563eb 0%, #1e3a8a 100%);
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+  transition: all 0.2s ease;
+}
+
+.auth-card button[type="submit"]:hover, 
+.auth-submit-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.3);
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+}
+
+.auth-card button[type="submit"]:active, 
+.auth-submit-btn:active {
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   FOOTER ROUTER LINKS STYLE CHANGERS
+   ========================================================================== */
+.auth-link {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 14.5px;
+  color: #64748b;
+}
+
+.auth-link a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 4px;
+  transition: color 0.15s ease;
+}
+
+.auth-link a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Helper Text styles for live validation notices */
+.text-danger {
+  color: #ef4444;
+}
+
+/* ==========================================================================
+   OPTIONAL SYSTEM ANIMATIONS & DESIGN TREATMENTS
+   ========================================================================== */
+@keyframes floatAnimation {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ==========================================================================
+   RESPONSIVE LAYOUT BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 900px) {
+  .auth-left {
+    display: none; /* Collapses the left vector art on Tablets/Phones to maximize input spacing */
+  }
+  .auth-right {
+    flex: 1;
+    padding: 24px;
+  }
+  .auth-container {
+    height: auto;
+    min-height: calc(100vh - 70px);
+  }
+}

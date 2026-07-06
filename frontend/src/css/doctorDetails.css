@@ -1,0 +1,274 @@
+/* src/css/doctorDetails.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ==========================================================================
+   1. GLOBAL FRAME CONTAINER ADJUSTMENTS
+   ========================================================================== */
+.patient-dashboard-container {
+  display: flex !important;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #f8fafc;
+  font-family: 'Poppins', sans-serif;
+}
+
+.details-page-content {
+  flex: 1;
+  padding: 35px;
+  overflow-y: auto;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.details-page-inner {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   2. MAIN DOCTOR BIOGRAPHY METRIC CARD
+   ========================================================================== */
+.details-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  overflow: hidden;
+}
+
+.avatar-side {
+  background: linear-gradient(180deg, #eff6ff 0%, #dbeafe 100%);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #e2e8f0;
+  min-width: 240px;
+}
+
+.avatar-side img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #ffffff;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  margin-bottom: 16px;
+}
+
+.experience-tag {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 50px;
+}
+
+/* CONTENT CONTAINER BLOCKS */
+.details-content {
+  padding: 40px;
+  flex: 1;
+}
+
+.title-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.title-block h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.specialty-pill {
+  background-color: #e0f2fe;
+  color: #0369a1;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 5px 16px;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background-color: #e2e8f0;
+  margin: 20px 0;
+}
+
+/* TWO-COLUMN MATRIX SPECIFICATION INFO GRID */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.info-item.full-width {
+  grid-column: span 2;
+}
+
+.info-item i {
+  font-size: 18px;
+  color: #2563eb;
+  background-color: #eff6ff;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-item strong {
+  display: block;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  color: #64748b;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.info-item p {
+  font-size: 14.5px;
+  color: #1e293b;
+  margin: 0;
+  font-weight: 500;
+}
+
+.fee-badge {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #475569;
+  display: inline-block;
+}
+
+.fee-badge strong {
+  color: #16a34a;
+  font-size: 18px;
+}
+
+/* ==========================================================================
+   3. SCHEDULER MATRIX GRID (CLICKABLE TRACK SELECTIONS)
+   ========================================================================== */
+.availability-section {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  padding: 35px;
+}
+
+.section-header-block h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.availability-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.availability-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.availability-card .day-header {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.availability-card .time-range {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* HOVER FEEDBACK HIGHLIGHT */
+.availability-card .action-hover-hint {
+  position: absolute;
+  bottom: -30px;
+  left: 0;
+  width: 100%;
+  background-color: #2563eb;
+  padding: 4px 0;
+  transition: bottom 0.2s ease-in-out;
+}
+
+.availability-card .action-hover-hint span {
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* HOVER TRIGGERS */
+.availability-card:hover {
+  background-color: #ffffff;
+  border-color: #2563eb;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.1);
+  padding-bottom: 26px; /* Balance spacing shift safely */
+}
+
+.availability-card:hover .action-hover-hint {
+  bottom: 0;
+}
+
+/* ==========================================================================
+   4. LAYOUT MEDIA QUERIES RESPONSIVENESS
+   ========================================================================== */
+@media (max-width: 800px) {
+  .details-card {
+    flex-direction: column;
+  }
+  .avatar-side {
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 30px;
+  }
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+  .info-item.full-width {
+    grid-column: span 1;
+  }
+  .title-block {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

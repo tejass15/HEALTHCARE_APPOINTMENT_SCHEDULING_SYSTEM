@@ -1,0 +1,126 @@
+.admin-layout{
+    display:flex;
+    min-height:100vh;
+    background:#f4f7fc;
+}
+
+.admin-sidebar{
+    width:260px;
+    background:#0f172a;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+}
+
+.logo{
+    color:white;
+    margin-bottom:30px;
+}
+
+.admin-sidebar a{
+    color:white;
+    text-decoration:none;
+    padding:14px;
+    margin-bottom:10px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.admin-sidebar a:hover{
+    background:#1e293b;
+}
+
+.logout-btn{
+    margin-top:auto;
+    background:red;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+}
+
+.admin-content{
+    flex:1;
+    padding:30px;
+}
+
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.dashboard-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.admin-table{
+    width:100%;
+    background:white;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+.admin-table th,
+.admin-table td{
+    padding:15px;
+    border-bottom:1px solid #ddd;
+}
+
+.form-container{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    width:600px;
+}
+
+.form-container form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.form-container input{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+}
+
+.form-container button{
+    padding:14px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    border-radius:10px;
+}
+
+.active-status{
+    color:green;
+    font-weight:bold;
+}
+
+.inactive-status{
+    color:red;
+    font-weight:bold;
+}
+
+.delete-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    margin-left:10px;
+}
+
+.deactivate-btn{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+}
